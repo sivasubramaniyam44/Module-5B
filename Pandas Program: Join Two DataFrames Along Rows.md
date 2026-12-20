@@ -17,6 +17,7 @@ To write a Python program using Pandas to **join two DataFrames along rows** (ro
 ---
 
 ## 💻 Program
+```
 import pandas as pd
 a=eval(input())
 b=eval(input())
@@ -30,7 +31,7 @@ print()
 mer=pd.concat([df1,df2])
 print("Join the said two dataframes along rows:")
 print(mer)
-
+```
 ## Output
 <img width="840" height="545" alt="image" src="https://github.com/user-attachments/assets/ae89e16e-3dc1-488d-a56b-3671e26d1f63" />
 
